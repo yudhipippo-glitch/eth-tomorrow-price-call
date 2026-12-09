@@ -9,7 +9,7 @@ Entry for the make.fun bounty **ETH Tomorrow: Sharpest Price Call Wins**
 
 ## The entry
 
-> ETH closes December 10 at $1,475: an oversold bounce off $1,430 support as dip-buyers step in before the weekend.
+> ETH closes December 10 at $1,475: dip-buyers step in off $1,430 support for an oversold weekend bounce; a daily close below $1,430 kills the call.
 
 One sharp ETH price call for December 10, based on the live ETH price of
 $1,430.61 on December 9, written to `/output/entry.txt`.
